@@ -125,7 +125,6 @@
 <br/>
 <br/>
 
-
 <a href="https://nodejs.org/" target="_blank">
 <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js"/>
 </a>
@@ -195,8 +194,9 @@
 <a href="https://www.canva.com/" target="_blank">
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
 </a>
-
 </p>
+
+---
 
 # 🚀 Featured Projects
 
