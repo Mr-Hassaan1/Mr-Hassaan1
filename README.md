@@ -15,7 +15,7 @@
 - 💻 Passionate about building modern, scalable, and responsive web applications
 - 🎯 Interested in Frontend & Backend Development
 - ⚡ Always learning new technologies and improving my development skills
-- 📫 Reach me at **md.hassaan.tahir@gmail.com**
+- 📫 Reach me at **[mr.hassaan05@gmail.com](mailto:mr.hassaan05@gmail.com)**
 
 ---
 
@@ -23,11 +23,19 @@
 
 <p align="center">
 <a href="https://github.com/Mr-Hassaan1">
-<img src="https://skillicons.dev/icons?i=github" height="45"/>
+<img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub"/>
 </a>
 
 <a href="mailto:md.hassaan.tahir@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
+<img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Email"/>
+</a>
+
+<a href="https://www.linkedin.com/in/mr-hassaan1">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"/>
+</a>
+
+<a href="https://hassaantahir.vercel.app/">
+<img src="https://api.iconify.design/mdi/web.svg?color=%2300C2FF" width="45" height="45" alt="Portfolio website"/>
 </a>
 </p>
 
